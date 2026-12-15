@@ -1,34 +1,25 @@
+
 class Solution {
 public:
     bool isPalindrome(string s) {
-      
-          for(int i=0;i<s.length();i++){
-            if(64<int(s[i]) && int(s[i])<91){
-                int y=int(s[i]);
-                y=y+32;
-                s[i]=char(y);
+        string ans;
+
+        for(int i = 0; i < s.length(); i++) {
+
+            if(s[i] >= 'A' && s[i] <= 'Z') {
+                ans += char(s[i] + 32);
+            }
+            else if(s[i] >= 'a' && s[i] <= 'z') {
+                ans += s[i];
+            }
+            else if(s[i] >= '0' && s[i] <= '9') {
+                ans += s[i];
             }
         }
-        // remove non useful character
-       string temp;
-       for(int i=0;i<s.length();i++){
-        if(('a'<=s[i] && s[i]<='z') || ('0' <= s[i] && s[i] <= '9')){
-            temp.push_back(s[i]);
-        }
-        else{
-            continue;
-        }
-       }
-       bool flag=true;
-       for(int i=0;i<temp.size()/2;i++){
-        if(temp[i]==temp[temp.size()-1-i]){
-            continue;
-        }
-        else{
-            flag=false;
-        }
-       }
-       return flag;
-       }
 
+        string rev = ans;
+        reverse(rev.begin(), rev.end());
+
+        return ans == rev;
+    }
 };
