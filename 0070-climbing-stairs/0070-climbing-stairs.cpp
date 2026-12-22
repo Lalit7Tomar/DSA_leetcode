@@ -1,13 +1,16 @@
 class Solution {
 public:
     vector<int> dp;
+    int r(int n){
+       if(n==1) return 1;
+      if(n==0) return 1;
+      if(dp[n-1]!=-1) return dp[n-1];
+      return dp[n-1]=r(n-1)+r(n-2);
+    }
     int climbStairs(int n) {
-        if(dp.empty()) dp.resize(n+1,-1);
-       if(n==0 || n==1) return 1;
-       if(dp[n]!=-1) return dp[n];
-       int left=climbStairs(n-1);
-       int right=climbStairs(n-2);
-       dp[n]=left+right;
-       return left+right;   
+      for(int i=0;i<n;i++){
+        dp.push_back(-1);
+      }
+      return r(n);
     }
 };
