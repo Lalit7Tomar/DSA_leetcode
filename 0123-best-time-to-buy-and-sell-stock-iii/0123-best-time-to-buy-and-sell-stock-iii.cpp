@@ -7,18 +7,15 @@ public:
        if(canbuy){
         int buy=-prices[i]+rec(i+1,prices,0,rem,dp);
         int notbuy=rec(i+1,prices,1,rem,dp);
-        max1=max(buy,notbuy);
-       }
+        max1=max(buy,notbuy); }
        else{
         int sell=prices[i]+rec(i+1,prices,1,rem-1,dp);
         int notsell=rec(i+1,prices,0,rem,dp);
-        max1=max(sell,notsell);
-       }
+        max1=max(sell,notsell); }
        return dp[i][canbuy][rem]=max1;
     }
     int maxProfit(vector<int>& prices) {
       vector<vector<vector<int>>> dp(prices.size(), vector<vector<int>>(2, vector<int>(3, -1)));  
-
        return rec(0,prices,1,2,dp); 
     }
 };
