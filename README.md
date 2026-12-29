@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0295-find-median-from-data-stream) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0292-nim-game) |
 | [0368-largest-divisible-subset](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0368-largest-divisible-subset) |
@@ -937,4 +940,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Lalit7Tomar/DSA_leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
