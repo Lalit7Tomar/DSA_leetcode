@@ -9,26 +9,28 @@
 class Solution {
 public:
     ListNode *detectCycle(ListNode *head) {
-       ListNode* a=head;
-      ListNode* b=head;
-       // check loop exist
-       bool result=false;
-       while(b!=nullptr && b->next!=nullptr){
-        a=a->next;
-        b=b->next->next;
-         if(a==b){
-            result=true;
-            break;
-         }
-       }
-       if(result==false){
-         return nullptr;
-       }
-       b=head;
-       while(a!=b){
-        a=a->next;
-        b=b->next;
-       }
-       return a;
+       /* t+y=x y=startto start of ring,x
+       */
+       ListNode* slow=head;
+       ListNode* fast=head;
+       bool cycle=false;
+       if(slow==nullptr || slow->next==nullptr) return nullptr;
+       while(fast!=nullptr && fast->next!=nullptr){
+        
+         slow=slow->next;
+         fast=fast->next->next;
+        if(slow==fast){
+         cycle=true;
+         break;
+        }
+        }
+        if(!cycle) return nullptr;
+        ListNode* a=head;
+        while(slow!=a){
+            slow=slow->next;
+            a=a->next;
+        }
+        return slow;
+        
     }
 };
