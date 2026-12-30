@@ -1,21 +1,15 @@
 class Solution {
 public:
     bool isPalindrome(ListNode* head) {
-        if (!head || !head->next) return true;
-        
-        vector<int> vals;
-        while (head != nullptr) {
-            vals.push_back(head->val);
-            head = head->next;
-        }
-        
-        int left = 0, right = vals.size() - 1;
-        while (left < right) {
-            if (vals[left] != vals[right]) return false;
-            left++;
-            right--;
-        }
-        
-        return true;
+       if(head==nullptr || head->next==nullptr) return true;
+       vector<int> v;
+       while(head!=nullptr){
+        v.push_back(head->val);
+        head=head->next;
+       }
+       for(int i=0;i<v.size()/2;i++){
+        if(v[i]!=v[v.size()-i-1]) return false;
+       }
+       return true;
     }
 };
