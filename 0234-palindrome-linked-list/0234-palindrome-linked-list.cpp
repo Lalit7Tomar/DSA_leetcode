@@ -2,14 +2,30 @@ class Solution {
 public:
     bool isPalindrome(ListNode* head) {
        if(head==nullptr || head->next==nullptr) return true;
-       vector<int> v;
-       while(head!=nullptr){
-        v.push_back(head->val);
+       ListNode* slow=head;
+       ListNode* fast=head;
+       while(fast->next!=nullptr && fast->next->next!=nullptr){
+        slow=slow->next;
+        fast=fast->next->next;
+
+       }
+       ListNode* a=slow->next;
+       slow->next=nullptr;
+       //reverse
+       ListNode* prev=nullptr;
+       ListNode* next=a->next;
+        while(a!=nullptr){
+            a->next=prev;
+            prev=a;
+            a=next;
+            if(next!=nullptr) next=next->next;
+        }
+        // commpare
+       while(prev!=nullptr){
+        if(prev->val!=head->val) return false;
+        prev=prev->next;
         head=head->next;
-       }
-       for(int i=0;i<v.size()/2;i++){
-        if(v[i]!=v[v.size()-i-1]) return false;
-       }
+       } 
        return true;
     }
 };
