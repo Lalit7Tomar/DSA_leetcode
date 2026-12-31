@@ -13,13 +13,11 @@ public:
             st.push_back(c);
         }
 
-        // If removals remain (e.g., non-decreasing digits), trim from the end
         while (k > 0 && !st.empty()) {
             st.pop_back();
             --k;
         }
 
-        // Strip leading zeros
         size_t idx = 0;
         while (idx < st.size() && st[idx] == '0') {
             ++idx;
